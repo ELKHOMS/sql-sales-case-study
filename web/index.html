@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL Sales Case Study · live SQL playground</title>
+<meta name="description" content="14 business questions answered in SQL on the Chinook sample database. Run and edit every query in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>SQL Sales Case Study</h1>
+    <p class="sub">14 business questions about a digital music store, answered in SQL. Every query runs <strong>in your browser</strong> on the real database (SQLite compiled to WebAssembly). Edit any query and run it again.</p>
+  </div>
+  <nav><a href="https://github.com/ELKHOMS/sql-sales-case-study">Code on GitHub</a></nav>
+</header>
+<div class="note">Data: the <a href="https://github.com/lerocha/chinook-database">Chinook</a> sample database (MIT, © Luis Rocha). Its customers and orders are generated, so the findings describe this sample, not a real business.</div>
+<main>
+  <aside>
+    <ol id="questions"></ol>
+    <button id="free" class="ghost">Write your own query</button>
+    <details id="schema"><summary>Tables and columns</summary><div id="schema-body">Loading…</div></details>
+  </aside>
+  <section>
+    <h2 id="q-title">Loading the database…</h2>
+    <p id="q-answer" class="answer"></p>
+    <p id="q-tech" class="tech"></p>
+    <textarea id="sql" spellcheck="false" aria-label="SQL query"></textarea>
+    <div class="bar">
+      <button id="run" disabled>Run query</button>
+      <button id="reset" class="ghost" disabled>Reset to original</button>
+      <span class="hint">Ctrl + Enter runs the query</span>
+      <span id="status"></span>
+    </div>
+    <div id="result"></div>
+  </section>
+</main>
+<footer>Built by Anas Elkhamisy · <a href="https://github.com/ELKHOMS">GitHub @ELKHOMS</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/sql.js@1.17.0/dist/sql-wasm.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

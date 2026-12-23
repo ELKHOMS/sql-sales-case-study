@@ -1,5 +1,7 @@
 # SQL Sales Case Study: a digital music store
 
+**Live demo:** https://elkhoms-sql-case-study.pages.dev — run and edit every query in your browser (SQLite on WebAssembly, no server).
+
 Fourteen business questions about a digital music store, each answered with one SQL query: CTEs, window functions (`LAG`, `RANK`, `DENSE_RANK`, `ROW_NUMBER`, `NTILE`, running totals and moving averages), conditional aggregation, self-joins and anti-joins. Every number in this README is produced by the queries in [`sql/`](sql) and checked by tests against an independent pandas calculation.
 
 ![Monthly revenue](docs/images/monthly_revenue.png)
@@ -24,6 +26,8 @@ Fourteen business questions about a digital music store, each answered with one 
 | 12 | How often do customers buy? | Every 235 days on average; never within 30 days | `LAG` per customer, `JULIANDAY` |
 | 13 | What is bought together? | 58% of Alternative & Punk orders also contain Rock | self-join on order, `HAVING` |
 | 14 | How much of the catalogue never sells? | **43% of tracks have never been sold** | anti-join with `LEFT JOIN ... IS NULL` |
+
+Run them yourself: the [live SQL playground](https://elkhoms-sql-case-study.pages.dev) loads the same database and queries (`python scripts/build_web.py` builds it into `site/` for any static host).
 
 Full result tables: [`results/results.md`](results/results.md) (and one CSV per query in [`results/`](results)).
 
