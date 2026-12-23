@@ -1,0 +1,5 @@
+segment,customers,avg_days_since_last_order,avg_orders,revenue,revenue_share_pct
+Champions,15,69.0,7.0,622.3,26.7
+"Lapsing, low value",16,355.0,6.9,600.94,25.8
+"At risk, high value",14,327.0,7.0,578.68,24.9
+"Active, lower spend",14,73.0,7.0,526.68,22.6
